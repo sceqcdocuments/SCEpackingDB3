@@ -1,7 +1,11 @@
 {
   "version": 2,
   "framework": null,
+  "outputDirectory": ".",
   "cleanUrls": false,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" }
+  ],
   "headers": [
     {
       "source": "/sw.js",
